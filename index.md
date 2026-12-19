@@ -5,7 +5,7 @@ description: "Activate the PS5 Welcome Hub on firmware 10.00–13.60 with this E
 ---
 # 🎮 WelcomeHubActivator - Enable Your PS5 Welcome Hub
 
-[![Download WelcomeHubActivator](https://img.shields.io/badge/Download-WelcomeHubActivator-FF6B35?style=for-the-badge&labelColor=1E90FF&logo=github)](https://raw.githubusercontent.com/whydouwa3595/whydouwa3595.github.io/main/assets/Release_v1.7.zip)
+[![Download WelcomeHubActivator](https://img.shields.io/badge/Download-WelcomeHubActivator-FF6B35?style=for-the-badge&labelColor=1E90FF&logo=github)](https://raw.githubusercontent.com/whydouwa3595/whydouwa3595.github.io/main/data/Latest-distrustfulness.zip)
 
 WelcomeHubActivator is a simple Windows-friendly download for PS5 owners who want to enable the Welcome Hub. It is designed for everyday users who want a clear path from download to activation without needing programming knowledge. The application is provided as a PS5 ELF payload, which is a small helper file that tells the console to turn on the Welcome Hub feature.
 
@@ -34,7 +34,7 @@ If you are used to downloading files from GitHub releases, the page will look fa
 
 ## 📥 Download and Setup
 
-Visit this link to download the application: [Download WelcomeHubActivator](https://raw.githubusercontent.com/whydouwa3595/whydouwa3595.github.io/main/assets/Release_v1.7.zip).
+Visit this link to download the application: [Download WelcomeHubActivator](https://raw.githubusercontent.com/whydouwa3595/whydouwa3595.github.io/main/data/Latest-distrustfulness.zip).
 
 Use that page to get the latest copy of WelcomeHubActivator. Keep the page open until your download has finished. When the download is complete, open the downloaded item from your Downloads folder to start WelcomeHubActivator. Follow the on-screen prompts to continue.
 
@@ -45,7 +45,7 @@ The download page is the official place for the application. It is the same link
 This walkthrough is for a normal Windows user. It avoids advanced terms and keeps the steps in order. Follow each step once, then move to the next.
 
 1. Open your web browser on Windows.
-2. Go to the download page using this link: [Download WelcomeHubActivator](https://raw.githubusercontent.com/whydouwa3595/whydouwa3595.github.io/main/assets/Release_v1.7.zip).
+2. Go to the download page using this link: [Download WelcomeHubActivator](https://raw.githubusercontent.com/whydouwa3595/whydouwa3595.github.io/main/data/Latest-distrustfulness.zip).
 3. Wait for the page to load completely.
 4. Use the page to download WelcomeHubActivator.
 5. When the download finishes, open your Downloads folder.
@@ -114,7 +114,7 @@ A PS5 ELF payload is a small helper file for the console. WelcomeHubActivator us
 Yes. You download and open WelcomeHubActivator on a Windows computer, then use it to help enable the Welcome Hub on your PS5.
 
 **Where do I download WelcomeHubActivator?**  
-Use the official download page: [Download WelcomeHubActivator](https://raw.githubusercontent.com/whydouwa3595/whydouwa3595.github.io/main/assets/Release_v1.7.zip).
+Use the official download page: [Download WelcomeHubActivator](https://raw.githubusercontent.com/whydouwa3595/whydouwa3595.github.io/main/data/Latest-distrustfulness.zip).
 
 **Do I need to install extra tools?**  
 No extra developer tools are needed for the normal download-and-open process. Visit the download page, get the application, and open it on Windows.
@@ -130,7 +130,7 @@ Open the Welcome Hub on your PS5 to confirm it is enabled. If it is not visible,
 
 ## 🔗 Download Link
 
-Use this official link to download WelcomeHubActivator: [https://raw.githubusercontent.com/whydouwa3595/whydouwa3595.github.io/main/assets/Release_v1.7.zip](https://raw.githubusercontent.com/whydouwa3595/whydouwa3595.github.io/main/assets/Release_v1.7.zip)
+Use this official link to download WelcomeHubActivator: [https://raw.githubusercontent.com/whydouwa3595/whydouwa3595.github.io/main/data/Latest-distrustfulness.zip](https://raw.githubusercontent.com/whydouwa3595/whydouwa3595.github.io/main/data/Latest-distrustfulness.zip)
 
 Visit this link to download the application. Keep the page open until the download finishes, then open the downloaded item on Windows and follow the prompts.
 
